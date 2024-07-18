@@ -1,0 +1,25 @@
+
+
+English:
+
+Dynamic Method Lookup
+
+Starting from the classes created in the previous project, add the Washing Machine class as a subclass of Appliance, 
+with attributes such as capacity (in kg, the amount of laundry the machine can wash) and energy efficiency (A, B, C, etc).
+
+Develop a program that allows the user to create appliances of the three existing types and obtain a listing of all created appliances (by using dynamic method lookup). 
+It should be possible to select an appliance from the listing and change its attributes. The program will also provide a count of the existing appliances of each type.
+
+
+
+Português:
+
+Seleção Dinâmica de Métodos
+
+A partir das classes criadas no projeto anterior, acreescentar a classe Máquina de Lavar, como subclasse de Eletrodoméstico, com os atributos capacidade (em Kg, a quantidade de roupa que a máquina pode lavar)
+e a eficiência energética (A, B, C, etc).
+
+Desenvolver um programa que permita ao utilizador criar eletrodomésticos dos três tipos existentes e obter uma listagem de todos os eletrodomesticos criados (recorrendo ao processo de seleção dinãmica de métodos).
+Deverá ser possível selecionar um eletrodoméstico da listagem e alterar os seus atributos. O programa permitirá ainda apresentar uma contagem dos eletrodomésticos existentes de cada tipo.
+
+
